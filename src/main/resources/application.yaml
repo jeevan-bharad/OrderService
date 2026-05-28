@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: ecomm-order-service
+
+
+server:
+  port: 8080
+logging:
+  level:
+    com.example.ecommorderservice.clients: DEBUG
+
