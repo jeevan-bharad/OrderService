@@ -17,7 +17,7 @@ public class InventoryClientConfig {
         return Logger.Level.FULL;
     }
 
-    @Bean
+    /*@Bean
     public Request.Options options()
     {
         return new Request.Options(Duration.ofMillis(3000),Duration.ofMillis(5000),true);
@@ -34,13 +34,13 @@ public class InventoryClientConfig {
         return requestTemplate -> {
         requestTemplate.header("x-corr-id", UUID.randomUUID().toString());
         };
-    }
-
+    }*/
+/*
     @Bean
     public ErrorDecoder errorDecoder()
     {
         return  new CustomErrorDecoder();
-    }
+    }*/
 
 
 
